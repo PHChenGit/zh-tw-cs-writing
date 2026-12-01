@@ -1,0 +1,12 @@
+{
+  "name": "tw-zh-writing",
+  "displayName": "繁體中文（台灣）寫作規範",
+  "version": "1.0.0",
+  "repository": "https://github.com/PHChenGit/zh-tw-cs-writing",
+  "description": "撰寫或編輯任何中文內容時，強制採用繁體中文與台灣用語慣例、全形標點與中英混排規範，並提供簡轉繁與大陸用語審查對照表。",
+  "suggestedPrompts": [
+    "審查這份 README 是否混入簡體字或大陸用語，並列出具體修改建議",
+    "將這段簡體中文技術文件轉換為符合台灣慣用語的繁體中文",
+    "幫我撰寫這支程式的繁體中文註解與使用說明文件"
+  ]
+}
